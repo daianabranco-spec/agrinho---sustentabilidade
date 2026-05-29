@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sustentabilidade</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background-color: #f4fff4;
+      color: #333;
+    }
+
+    header{
+      background: linear-gradient(to right, #2e8b57, #3cb371);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav{
+      background-color: #256d45;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a{
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover{
+      color: #d4ffd4;
+    }
+
+    .banner{
+      height: 300px;
+      background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+      font-size: 35px;
+      font-weight: bold;
+    }
+
+    .container{
+      padding: 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card{
+      background-color: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover{
+      transform: scale(1.03);
+    }
+
+    .card h2{
+      color: #2e8b57;
+      margin-bottom: 10px;
+    }
+
+    footer{
+      background-color: #256d45;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    button{
+      background-color: #3cb371;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover{
+      background-color: #2e8b57;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🌱 Sustentabilidade</h1>
+    <p>Cuidando do planeta para as futuras gerações</p>
+  </header>
+
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Projetos</a>
+    <a href="#">Reciclagem</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <div class="banner">
+    Preserve a Natureza 🌍
+  </div>
+
+  <section class="container">
+
+    <div class="card">
+      <h2>♻ Reciclagem</h2>
+      <p>
+        A reciclagem reduz a quantidade de lixo e ajuda a preservar os recursos naturais.
+      </p>
+      <button>Saiba Mais</button>
+    </div>
+
+    <div class="card">
+      <h2>🌳 Reflorestamento</h2>
+      <p>
+        Plantar árvores contribui para diminuir o aquecimento global e melhorar o ar.
+      </p>
+      <button>Saiba Mais</button>
+    </div>
+
+    <div class="card">
+      <h2>💧 Economia de Água</h2>
+      <p>
+        Pequenas atitudes ajudam a economizar água e evitar desperdícios.
+      </p>
+      <button>Saiba Mais</button>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2026 - Site sobre Sustentabilidade
+  </footer>
+
+</body>
+</html>
